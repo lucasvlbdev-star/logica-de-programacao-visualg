@@ -19,7 +19,7 @@ inicio
             Escreva("Digite um novo passo: ")
             Leia(P)
          senao
-            Se ((abs(I - F) % abs(P) <> 0) entao
+            Se ((abs(I - F) % abs(P)) <> 0) entao
                Escreval("O número",P," não gera uma contagem completa")
                Escreva("Digite um novo passo: ")
                Leia(P)
