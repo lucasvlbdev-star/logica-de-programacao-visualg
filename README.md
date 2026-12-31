@@ -7,4 +7,6 @@ O algoritmo permite que o usuário escolha o intervalo e o passo da contagem, re
 O projeto possui duas versões:
 - CONTADOR INTELIGENTE_Enquanto.ALG: utiliza a estrutura ENQUANTO
 - CONTADOR INTELIGENTE_REPITA.ALG: utiliza a estrutura REPITA
+- CONTADOR INTELIGENTE_PARA.ALG: utiliza as estruturas ENQUANTO e PARA
+
 Ambas geram o mesmo resultado, mas permitem explorar diferentes formas de utilizar estruturas de repetição.
