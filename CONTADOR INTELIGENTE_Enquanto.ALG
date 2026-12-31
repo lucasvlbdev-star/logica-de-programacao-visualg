@@ -3,24 +3,24 @@ var
    I, F, P:Inteiro
    V: logico
 inicio
-   Escreva("Digite o número de início: ")
+   Escreva("Digite o nÃºmero de inÃ­cio: ")
    Leia(I)
-   Escreva("Digite o número de encerramento: ")
+   Escreva("Digite o nÃºmero de encerramento: ")
    Leia(F)
    Se (I = F) entao
-      Escreval("Não existe diferença entre os números para a realização da contagem")
+      Escreval("NÃ£o existe diferenÃ§a entre os nÃºmeros para a realizaÃ§Ã£o da contagem")
    senao
       Escreva("Defina o passo da contagem: ")
       Leia(P)
       V <- falso
       Enquanto (V = falso) faca
          Se (P = 0) entao
-            Escreval("O número 0 não é aceito como passo, isso gera um loop!")
+            Escreval("O nÃºmero 0 nÃ£o Ã© aceito como passo, isso gera um loop!")
             Escreva("Digite um novo passo: ")
             Leia(P)
          senao
-            Se ((abs(I - F) % P) <> 0) entao
-               Escreval("O número",P," não gera uma contagem completa")
+            Se ((abs(I - F) % abs(P) <> 0) entao
+               Escreval("O nÃºmero",P," nÃ£o gera uma contagem completa")
                Escreva("Digite um novo passo: ")
                Leia(P)
          senao
